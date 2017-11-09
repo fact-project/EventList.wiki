@@ -16,9 +16,6 @@ Note: The location of the mentioned tools is not fixed to this repo yet and migh
 # How to generate a noise db file?
 Eventlist provides two executables for this purpose. [detail here](How-to-create-a-Noise-Database)
 
-* noiseDB - is the path to you noise db file
-* noiseDB - should point to the fact raw data directory containing e.g. all pedestal files you need.
-
 # How to generate MCs with fact-tools
 fact-tools provides processors for this job:
 
