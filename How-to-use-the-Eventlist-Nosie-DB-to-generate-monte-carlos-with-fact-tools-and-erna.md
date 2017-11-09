@@ -13,6 +13,12 @@ Note: The location of the mentioned tools is not fixed to this repo yet and migh
 * Ceres Monte Carlo Simulations of CORSIKA produced airshowers, containing all camera related simulations but no simulations of NSB photons, Darkcounts, el. Noise. These properties are provided by the pedestal events
 * Pedestal Events: from FACT data (either from direct pedestal measurements or interleaved pedestal or both. 
 
+# How to generate a noise db file?
+Eventlist provides two executables for this purpose. [detail here](How-to-create-a-Noise-Database)
+
+* noiseDB - is the path to you noise db file
+* noiseDB - should point to the fact raw data directory containing e.g. all pedestal files you need.
+
 # How to generate MCs with fact-tools
 fact-tools provides processors for this job:
 
@@ -26,7 +32,7 @@ The key properties in this example are:
 <property name="dataFolder" value="/path/to/data/" />
 ```
 * noiseDB - is the path to you noise db file
-* noiseDB - should point to the fact raw data directory containing e.g. all pedestal files you need.
+* dataFolder - should point to the fact raw data directory containing e.g. all pedestal files you need.
 
 An example call of erna would look like this:
 ```
